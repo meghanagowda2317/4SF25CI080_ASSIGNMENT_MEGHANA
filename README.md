@@ -1,13 +1,15 @@
 # Flight Price Analysis – Exploratory Data Analysis (EDA)
 
 ## Project Overview
-This project focuses on analyzing flight price data using Python. Exploratory Data Analysis (EDA) and data preprocessing techniques are used to understand flight pricing patterns and identify factors that influence ticket prices.
+This project focuses on analyzing flight prices using Python. It involves data inspection, data cleaning, exploratory data analysis, feature engineering, and categorical encoding to understand flight pricing patterns.
 
 ## Dataset
-- Dataset Name: Clean_Dataset.csv
-- Format: CSV
-- Data Source: Flight Price Prediction Dataset
-- The dataset contains information about airlines, source cities, destination cities, departure time, arrival time, flight duration, number of stops, class, days left, and ticket prices.
+- **Dataset Name:** Flight Price Prediction
+- **Source:** Kaggle
+- **Dataset Link:** https://www.kaggle.com/datasets/shubhambathwal/flight-price-prediction
+- **File Used:** Clean_Dataset.csv
+
+The dataset contains information about airlines, source cities, destination cities, departure time, arrival time, duration, number of stops, class, days left, and flight prices.
 
 ## Technologies Used
 - Python
@@ -20,34 +22,50 @@ This project focuses on analyzing flight price data using Python. Exploratory Da
 ## Project Workflow
 
 ### 1. Data Loading and Initial Inspection
-- Imported the required Python libraries.
-- Loaded the dataset from a ZIP file.
-- Inspected the first and last records.
-- Checked dataset dimensions, columns, data types, and statistical summaries.
+Loaded the dataset and examined its structure, columns, data types, and statistical summaries.
 
 ### 2. Data Quality Assessment
 - Checked missing values.
-- Calculated missing value percentages.
-- Visualized missing values using a heatmap.
 - Identified and removed duplicate records.
-- Checked unique categorical values.
-- Detected price outliers using a boxplot and the IQR method.
+- Examined categorical values.
+- Detected price outliers using the IQR method.
 
 ### 3. Exploratory Data Analysis (EDA)
-Created visualizations to analyze:
-- Distribution of flight prices.
-- Average flight prices by airline.
-- Flight prices by class.
-- Flight prices by number of stops.
-- Average prices by source and destination cities.
-- Correlation between numerical variables.
+- Flight price distribution.
+- Average price by airline.
+- Price comparison by class.
+- Price analysis by number of stops.
+- Source and destination city analysis.
+- Correlation heatmap.
 
 ### 4. Data Cleaning and Feature Engineering
-- Checked data types and missing values.
-- Created a new feature called `duration_minutes`.
-- Verified the cleaned dataset.
+Checked data types and created a new feature called `duration_minutes`.
 
 ### 5. Encoding Categorical Variables
-- Identified categorical columns.
-- Applied One-Hot Encoding using `pd.get_dummies()`.
-- Created an encoded
+Applied One-Hot Encoding using `pd.get_dummies()`.
+
+### 6. Advanced Data Analysis and Insights
+Analyzed:
+- Average airline prices.
+- Class-wise prices.
+- Prices based on stops.
+- Departure time and flight prices.
+- Flight duration versus price.
+- Days left versus average price.
+- Number of flights by airline.
+
+### 7. Final Dataset Summary
+Summarized the final dataset and exported cleaned and encoded datasets into CSV files.
+
+## Output Files
+- `cleaned_flight_dataset.csv`
+- `encoded_flight_dataset.csv`
+
+## Conclusion
+This project helped in understanding flight price patterns through exploratory data analysis and data preprocessing. It demonstrates the use of Python libraries for data analysis, visualization, and feature engineering.
+
+## Author
+**Meghana M P**
+
+Artificial Intelligence and Machine Learning  
+Sahyadri College of Engineering and Management
